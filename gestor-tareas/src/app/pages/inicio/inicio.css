@@ -1,0 +1,50 @@
+.inicio{
+
+    margin-top:60px;
+
+    text-align:center;
+
+}
+
+h1{
+
+    font-size:50px;
+
+}
+
+h2{
+
+    color:#2563eb;
+
+}
+
+p{
+
+    font-size:20px;
+
+}
+button{
+
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
